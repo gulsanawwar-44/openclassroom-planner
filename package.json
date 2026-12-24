@@ -1,0 +1,14 @@
+{
+  "name": "openclassroom-planner",
+  "version": "1.0.0",
+  "private": false,
+  "description": "A lightweight, privacy-friendly classroom task planner.",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --check app.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
