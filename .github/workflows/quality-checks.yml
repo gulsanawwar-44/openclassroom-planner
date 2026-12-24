@@ -20,6 +20,6 @@ jobs:
         with:
           node-version: 20
       - name: Check JavaScript syntax
-        run: node --check app.js
+        run: npm run check
       - name: Run project smoke tests
-        run: node --test
+        run: npm test
