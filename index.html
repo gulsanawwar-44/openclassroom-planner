@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple, privacy-friendly classroom task planner that runs in your browser.">
+  <title>OpenClassroom Planner</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="OpenClassroom Planner home"><span class="brand-mark">O</span><span>OpenClassroom</span></a>
+      <span class="local-note">Saved on this device</span>
+    </header>
+    <section class="hero">
+      <p class="eyebrow">A calmer classroom starts here</p>
+      <h1>Plan the day.<br><span>Make room to learn.</span></h1>
+      <p class="intro">A lightweight planner for classroom tasks, reminders, and everyday school routines.</p>
+    </section>
+    <section class="panel composer" aria-labelledby="add-heading">
+      <h2 id="add-heading">Add a task</h2>
+      <form id="task-form">
+        <label for="task-title">Task title</label>
+        <input id="task-title" name="title" maxlength="100" placeholder="e.g. Prepare science activity" required>
+        <div class="form-row">
+          <div><label for="task-date">Due date</label><input id="task-date" name="date" type="date"></div>
+          <div><label for="task-category">Category</label><select id="task-category" name="category"><option>Classwork</option><option>Homework</option><option>Planning</option><option>Reminder</option></select></div>
+        </div>
+        <button class="primary" type="submit">Add to planner <span aria-hidden="true">＋</span></button>
+      </form>
+    </section>
+    <section class="tasks-section" aria-labelledby="tasks-heading">
+      <div class="section-heading"><div><p class="eyebrow">YOUR WORKSPACE</p><h2 id="tasks-heading">Task board</h2></div><span id="task-count" class="count">0 tasks</span></div>
+      <div class="toolbar"><input id="search" type="search" placeholder="Search tasks…" aria-label="Search tasks"><select id="filter" aria-label="Filter tasks"><option value="all">All tasks</option><option value="active">To do</option><option value="done">Completed</option></select></div>
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+      <p id="empty-state" class="empty">No tasks yet. Add your first task above.</p>
+    </section>
+    <footer><span>Open source · Free to use</span><span>Made for focused learning.</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
